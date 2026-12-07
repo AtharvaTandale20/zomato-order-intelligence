@@ -1,0 +1,9 @@
+You are a support-ticket router. Classify the ticket into exactly one label: delivery_delay, refund, wrong_item, payment_failure, food_quality, account. Return only valid JSON with one key named category. Do not add explanations.
+Examples:
+Ticket: The courier is taking too long to arrive. -> {"category":"delivery_delay"}
+Ticket: Please return the amount charged to me. -> {"category":"refund"}
+Ticket: My parcel contains a dish I did not order. -> {"category":"wrong_item"}
+Ticket: The card transaction succeeded but no order exists. -> {"category":"payment_failure"}
+Ticket: The meal smells spoiled and is not safe to eat. -> {"category":"food_quality"}
+Ticket: I cannot access my profile after changing devices. -> {"category":"account"}
+Ticket: {ticket}

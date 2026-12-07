@@ -1,0 +1,2 @@
+# Serving and responsible AI
+FastAPI endpoints, Pydantic request validation, prediction logging without request bodies, a rolling monitoring object, drift PSI/KS utilities, and basic release checks are implemented. Run `PYTHONPATH=. python tests/api_checks.py` and `PYTHONPATH=. python scripts/partE_checks.py`; paste measured outputs into docs/verification_log.md. Fairness, full per-column privacy inventory, full drift-shift scenario, gate fail demonstration and human-oversight band calculations remain to be completed from the generated metrics before academic submission.
