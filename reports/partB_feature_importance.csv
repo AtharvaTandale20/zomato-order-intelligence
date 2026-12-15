@@ -1,0 +1,34 @@
+feature,importance
+cat__weather_heavy_rain,13.648534221214621
+num__distance_km,11.077615145296718
+cat__weather_rain,5.739854449263309
+num__prep_time_min,4.825895458440686
+num__rider_load,2.5611127206332935
+num__peak_hour,2.474672705385442
+cat__distance_band_short,0.6976608654234105
+num__avg_prep_min,0.668956299220248
+cat__cuisine_North Indian,0.2448907186298528
+cat__cuisine_Desserts,0.22121197680497298
+cat__distance_band_medium,0.20177005515559818
+cat__payment_mode_upi,0.17846711037657242
+cat__cuisine_South Indian,0.17064784104163847
+num__hour,0.1584399145388727
+cat__payment_mode_cod,0.15473003843186622
+cat__city_Delhi,0.14258200591197068
+num__order_value_inr,0.13937021061424448
+cat__payment_mode_wallet,0.12806846474734146
+num__distance_rain_interaction,0.12202651721313579
+cat__city_Hyderabad,0.10998717359423829
+cat__city_Pune,0.09754111170330798
+num__hour_cos,0.08717741183505066
+num__restaurant_id,0.0668192147193015
+cat__cuisine_Pizza,0.06285070460685252
+num__promo_used,0.05659781967375126
+num__rating,0.04490094028999029
+num__items,0.04445278478340938
+num__is_value_outlier,0.039077965259532325
+num__hour_sin,0.026373632669852213
+cat__cuisine_Chinese,0.02421412983668887
+cat__city_Mumbai,0.015643288983823448
+num__restaurant_order_frequency,0.014666304734494698
+num__price_tier,0.0013424769325387836

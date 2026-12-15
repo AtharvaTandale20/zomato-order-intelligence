@@ -1,0 +1,16 @@
+experiment,model,parameters,validation_RMSE,validation_MAE,validation_R2,oob_score,best_iteration
+Ridge_alpha_10,Ridge,"{""alpha"": 10}",4.778265887999952,3.47479593624392,0.8884716131114234,,
+Ridge_alpha_5,Ridge,"{""alpha"": 5}",4.779350138274161,3.4747306278379404,0.8884209929046004,,
+Ridge_alpha_1,Ridge,"{""alpha"": 1}",4.78077873893511,3.475164091998506,0.8883542785345879,,
+Ridge_alpha_0.5,Ridge,"{""alpha"": 0.5}",4.780995371256805,3.475244187510642,0.8883441602584061,,
+Ridge_alpha_0.1,Ridge,"{""alpha"": 0.1}",4.781175031186429,3.475310904295522,0.8883357685091319,,
+Ridge_alpha_0.01,Ridge,"{""alpha"": 0.01}",4.781216239855644,3.4753269196608874,0.8883338436458174,,
+Ridge_alpha_0.001,Ridge,"{""alpha"": 0.001}",4.781220376656413,3.475328566651377,0.8883336504142971,,
+Ridge_alpha_100,Ridge,"{""alpha"": 100}",4.824923421256707,3.524612664090358,0.8862829341653823,,
+XGBoost_1,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05, ""subsample"": 0.8}",4.878280681905979,3.565193179857021,0.8837539070410029,,228.0
+XGBoost_2,XGBoost,"{""max_depth"": 5, ""learning_rate"": 0.05, ""subsample"": 0.8}",4.9138706139136,3.604211961513029,0.8820515522825509,,146.0
+XGBoost_3,XGBoost,"{""max_depth"": 4, ""learning_rate"": 0.03, ""subsample"": 0.9}",4.929891490872274,3.599750238775335,0.8812811950040487,,327.0
+RandomForest_2,RandomForest,"{""n_estimators"": 300, ""max_depth"": null, ""min_samples_leaf"": 2}",5.219867936804044,3.870208746861424,0.8669043607156535,0.8669913419110784,
+RandomForest_1,RandomForest,"{""n_estimators"": 200, ""max_depth"": 15, ""min_samples_leaf"": 2}",5.232317511001943,3.8812499867658583,0.8662687277685137,0.8665501077184887,
+RandomForest_3,RandomForest,"{""n_estimators"": 400, ""max_depth"": 20, ""min_samples_leaf"": 3}",5.23842260445251,3.8841107123913634,0.8659564691080974,0.8672690711054694,
+Baseline,DummyRegressor,"{""strategy"": ""mean""}",14.3093005256493,11.287425278618976,-0.0001879211423352345,,
