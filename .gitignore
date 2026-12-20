@@ -5,5 +5,3 @@ venv/
 .env
 chroma_store/
 logs/predictions.jsonl
-*.joblib
-*.pt
