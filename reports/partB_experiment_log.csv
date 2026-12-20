@@ -12,5 +12,5 @@ XGBoost_2,XGBoost,"{""max_depth"": 5, ""learning_rate"": 0.05, ""subsample"": 0.
 XGBoost_3,XGBoost,"{""max_depth"": 4, ""learning_rate"": 0.03, ""subsample"": 0.9}",4.929891490872274,3.599750238775335,0.8812811950040487,,327.0
 RandomForest_2,RandomForest,"{""n_estimators"": 300, ""max_depth"": null, ""min_samples_leaf"": 2}",5.219867936804044,3.8702087468614246,0.8669043607156535,0.8669913419110784,
 RandomForest_1,RandomForest,"{""n_estimators"": 200, ""max_depth"": 15, ""min_samples_leaf"": 2}",5.232317511001942,3.8812499867658583,0.8662687277685137,0.8665501077184887,
-RandomForest_3,RandomForest,"{""n_estimators"": 400, ""max_depth"": 20, ""min_samples_leaf"": 3}",5.238422604452509,3.8841107123913634,0.8659564691080974,0.8672690711054694,
+RandomForest_3,RandomForest,"{""n_estimators"": 400, ""max_depth"": 20, ""min_samples_leaf"": 3}",5.238422604452509,3.8841107123913625,0.8659564691080974,0.8672690711054694,
 Baseline,DummyRegressor,"{""strategy"": ""mean""}",14.3093005256493,11.287425278618976,-0.0001879211423352345,,
