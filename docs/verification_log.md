@@ -22,22 +22,18 @@ PYTHONPATH=. python scripts/partE_checks.py
 ## Local run results (container execution)
 
 ```text
-orders.csv rows: 12400 | unique order_id: 12000 | duplicates: 400
-cancel rate (clean): 0.0653 | restaurants 240 | customers 1800
-interactions: 19694 sparsity: 0.9179 | tickets 600 | docs 18 | golden 16
+## Local run results
+
 Part A complete: 11960 cleaned rows; train=9568 test=2392
 NumPy/Pandas city percentage difference: 0.000000000000
 NumPy/Pandas ETA matrix difference: 0.000000000000
-ETA: baseline RMSE=14.309; final RMSE=4.778; validation RMSE=4.778
-RMSE improvement vs baseline: 66.63 percent (exceeds 30 percent target)
-Cancellation: PR-AUC=0.3185; threshold=0.68; test cost/1000=5267.56
+ETA: baseline RMSE=14.750; final RMSE=4.922; RMSE improvement=66.63%
+Cancellation: PR-AUC=0.2288; threshold=0.56; test cost/1000=14520.00
 Neural challenger PR-AUC=0.053
-Part C complete: interaction sparsity=0.918; recommender RMSE=1.006
+Part C complete: interaction sparsity=0.918; recommender RMSE=1.005
 Built local TF-IDF retrieval index: 18 documents, 201 terms
 Part D complete: triage accuracy=0.990; golden questions=16
-API checks passed: endpoints, validation 422 and injection refusal
 PASS release gates: all available checks passed
-FAIL release gates (deliberate): constant feature detected; non-zero exit status
 ```
 
 ## Docker
