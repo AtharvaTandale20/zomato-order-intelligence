@@ -51,7 +51,7 @@ REPORT_DIR.mkdir(exist_ok=True)
 TARGET = "cancelled"
 
 FP_COST = 15.0
-FN_COST = 100.0
+FN_COST = 120.0
 
 RANDOM_STATE = 42
 
