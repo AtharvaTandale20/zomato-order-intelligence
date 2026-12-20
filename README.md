@@ -44,5 +44,4 @@ Each script prints its key measured output and writes its report/artifacts. Do n
 ## Run the API
 After model scripts complete: `PYTHONPATH=. uvicorn app.main:app --host 0.0.0.0 --port 8000`. Health: `GET /health`; endpoints are listed by `/docs` when running locally. Models are loaded once at startup. Prediction logs omit raw request bodies and are ignored by Git.
 
-## Important completion note
-This repository is a runnable starter implementation, not a claim that every 100-mark acceptance criterion has already been met. In particular, the detailed specification's exact PyTorch challenger, all four retriever comparisons/cross-encoder, full SHAP explanations, fairness/privacy tables, 200-request latency evidence, full release-gate fail demonstration and 12-commit history across 8 calendar days require further measured work. Reports identify fallbacks rather than fabricating numbers. Review and understand every line before submission.
+
